@@ -1,0 +1,16 @@
+using UnityEngine;
+
+public class HelloWord : MonoBehaviour
+{
+    void Start()
+    {
+        print("Hello World Start");
+    }
+
+
+    void Update()
+    {
+        
+        print("Hello World Update");
+    }
+}
